@@ -1,0 +1,5 @@
+generate_readme.py
+.vscode/
+__pycache__/
+.ds_store
+.DS_Store
